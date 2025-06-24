@@ -3,5 +3,5 @@
 |ZPS001|                   |                 | Torsken |
 |ZPS002|1050|2700| Spikies |
 |ZPS003|1700|2700| Leafy |
-|ZPS004|1580|2650| Fnugget |
-|ZPS005|1080|2760| Aloe |
+|ZPS004|1580|2650| Aloe |
+|ZPS005|1080|2760| Fnugget |
