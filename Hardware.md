@@ -1,0 +1,1 @@
+The goal was to limit the amount of custom PCB work required, by using commonly available breakout modules. In addition to the electronics, a casing has also be designed to make the device "look pretty".
